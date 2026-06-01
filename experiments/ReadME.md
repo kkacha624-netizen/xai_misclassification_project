@@ -27,8 +27,27 @@
     - exp004_gradcam_correct
     - exp005_compare_correct_misclassified
     - exp006_xai_guided_improvement
-    
+
 - 実験ディレクトリ構成
+  - 基本構成
+    ```
+    expXXX_experiment_name/
+    ├─ config.yaml
+    ├─ result.md
+    ├─ metrics.csv または results.csv
+    ├─ logs/
+    └─ figures/
+    ```
+
+  - 管理方針
+    - 各実験は1つのディレクトリで管理する
+    - 実験結果は`config.yaml`に記録する
+    - 実験結果と考察は`result.md`に記録する
+    - 数値結果はCSV形式で保存する
+    - 図や可視化結果は`figures/`に保存する
+    - 重いモデルファイルや大量の画像はGit管理しない
+
+  - 具体
     ```
     experiments/
     ├─ README.md
@@ -49,19 +68,48 @@
     │  │  └─ .gitkeep
     │  └─ figures/
     │     └─ .gitkeep
-    └─ exp003_gradcam_misclassified/
-    ├─ config.yaml
-    ├─ result.md
-    ├─ gradcam_results.csv
-    ├─ logs/
-    │  └─ .gitkeep
-    └─ figures/
-        ├─ originals/
-        │  └─ .gitkeep
-        ├─ heatmaps/
-        │  └─ .gitkeep
-        └─ overlays/
-            └─ .gitkeep
+    ├─ exp003_gradcam_misclassified/
+    |   ├─ config.yaml
+    |   ├─ result.md
+    |   ├─ gradcam_results.csv
+    |   ├─ logs/
+    |   │  └─ .gitkeep
+    |   └─ figures/
+    |       ├─ originals/
+    |       │  └─ .gitkeep
+    |       ├─ heatmaps/
+    |       │  └─ .gitkeep
+    |       └─ overlays/
+    |           └─ .gitkeep
+    ├─ exp004_gradcam_correct/
+    |   ├─ config.yaml
+    |   ├─ result.md
+    |   ├─ gradcam_results.csv
+    |   ├─ logs/
+    |   │  └─ .gitkeep
+    |   └─ figures/
+    |       ├─ originals/
+    |       │  └─ .gitkeep
+    |       ├─ heatmaps/
+    |       │  └─ .gitkeep
+    |       └─ overlays/
+    |           └─ .gitkeep
+    ├─ exp005_compare_correct_misclassified/
+    |   ├─ config.yaml
+    |   ├─ result.md
+    |   ├─ compare_results.csv
+    |   ├─ logs/
+    |   │  └─ .gitkeep
+    |   └─ figures/
+    |       └─ .gitkeep
+    └─ exp006_xai_guided_improvement/
+       ├─ config.yaml
+       ├─ result.md
+       ├─ results.csv
+       ├─ logs/
+       │  └─ .gitkeep
+       └─ figures/
+          └─ .gitkeep
     ```
 
 ## 実験一覧
