@@ -1,5 +1,7 @@
 # XAI Misclassification Analysis
 
+**分析準備中**　[学習処理](src/train.py) と [評価処理](src/evaluate.py) を実装しています。今後は誤分類例を抽出し、正しく分類できた例と Grad-CAM の可視化を比較します。実験結果は集計後に掲載します。
+
 ## 概要
 
 本リポジトリは、画像分類モデルの誤分類に対してXAI手法を適用し、
